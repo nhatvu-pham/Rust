@@ -1,0 +1,35 @@
+enum IpAddrKind {
+    V4,
+    V6,
+}
+
+enum IpAddr {
+    V4(u8, u8, u8, u8),
+    V6(String),
+}
+
+#[derive(Debug)] 
+enum Message {
+    Quit,
+    Move { x: i32, y: i32 }, // data associated has name like struct
+    Write(String),
+    ChangeColor(i32, i32, i32),
+}
+
+impl Message {
+    fn call(&self) {
+        dbg!(self);
+    }
+}
+
+fn main() {
+    let four = IpAddrKind::V4;
+    let six = IpAddrKind::V6;
+
+    // V4 is a function that return an instance of IpAddr enum
+    let home = IpAddr::V4(127, 0, 0, 1);
+    let loopback = IpAddr::V6(String::from("::1"));
+
+    let m = Message::Move{x: 4, y: 5};
+    m.call();
+}

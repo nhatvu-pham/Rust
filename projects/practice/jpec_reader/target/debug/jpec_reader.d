@@ -1,0 +1,1 @@
+D:\Studying\Academic\PVNV\Rust\projects\practice\jpec_reader\target\debug\jpec_reader.exe: D:\Studying\Academic\PVNV\Rust\projects\practice\jpec_reader\build.rs D:\Studying\Academic\PVNV\Rust\projects\practice\jpec_reader\src\main.rs

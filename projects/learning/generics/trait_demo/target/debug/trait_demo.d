@@ -1,0 +1,1 @@
+D:\Studying\Academic\PVNV\Rust\projects\learning\generics\trait_demo\target\debug\trait_demo.exe: D:\Studying\Academic\PVNV\Rust\projects\learning\generics\trait_demo\src\lib.rs D:\Studying\Academic\PVNV\Rust\projects\learning\generics\trait_demo\src\main.rs

@@ -1,0 +1,1 @@
+D:\Studying\Academic\PVNV\Rust\projects\practice\minigrep\target\debug\minigrep.exe: D:\Studying\Academic\PVNV\Rust\projects\practice\minigrep\src\lib.rs D:\Studying\Academic\PVNV\Rust\projects\practice\minigrep\src\main.rs

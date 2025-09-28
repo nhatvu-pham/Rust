@@ -1,0 +1,1 @@
+cargo:rustc-link-search=all=D:\Studying\Academic\PVNV\Rust\projects\practice\jpec_reader\gnu-mingw\lib\64

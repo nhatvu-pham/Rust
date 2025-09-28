@@ -1,0 +1,1 @@
+D:\Studying\Academic\PVNV\Rust\projects\learning\functional\iterator\target\debug\iterator.exe: D:\Studying\Academic\PVNV\Rust\projects\learning\functional\iterator\src\lib.rs D:\Studying\Academic\PVNV\Rust\projects\learning\functional\iterator\src\main.rs
